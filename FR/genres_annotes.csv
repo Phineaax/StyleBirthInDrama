@@ -1,0 +1,443 @@
+genre_flattened,count,genre_associe
+Comédie,613,Comédie
+Tragédie,304,Tragédie
+Tragi-Comédie,67,Tragi-Comédie
+Drame,49,Drame
+conversation,43,conversation
+opuscule dramatique,31,opuscule dramatique
+monologue,29,monologue
+monologue en vers,16,monologue
+les jeux de la petite thalie.,13,Proverbe dramatique
+proverbe,12,proverbe
+dialogue,9,dialogue
+saynete,8,saynète
+pastorale,7,pastorale
+opera comique,6,opera comique
+proverbe.,6,proverbe
+des jeux champetres des enfants,6,Théâtre d'éducation
+piece en un acte.,6,piece en un acte
+prologue,6,prologue
+piece d'un acte,5,piece d'un acte
+monologue comique,4,monologue comique
+parade.,4,parade
+proverbe dramatique.,3,proverbe
+joue sur la scene du theatre de l'odeon le 1er juin 1908,3,à annoter
+monologue dramatique,3,monologue dramatique
+divertissement,3,à annoter
+opera,3,autre
+conversation galante,3,dialogue
+monologue pour enfants,3,monologue
+conversation.,3,dialogue
+vaudeville en un acte,2,vaudeville
+mystere,2,mystère
+theatre de guignol.,2,Comédie
+monologue en prose,2,monologue
+mascarade,2,autre
+poeme heroique,2,Tragi-Comédie
+ballet,2,autre
+dialogue pour l'enfance,2,dialogue
+monologue en vers.,2,monologue
+ou les freres ennemis,2,Tragédie
+ou la clemence d'auguste,2,Tragédie
+gravures de charles martin,2,Comédie
+poeme dramatique,2,autre
+dans brelans de prologues,2,autre
+prix : 50 centimes,2,monologue
+piece en un acte et en vers.,2,Comédie
+monologue dramatique en vers,2,monologue dramatique
+en un acte et en vers.,2,Comédie
+piece en un acte,2,à annoter
+farce en un acte.,2,Farce
+dix-huitieme proverbe.,2,proverbe
+dans les jeux de la petite thalie.,2,à annoter
+representee pour le premiere fois le 8 novembre 1877.,2,Comédie
+scene lyrique.,2,autre
+ou les amants brouilles,2,Comédie
+proverbe en un acte,2,proverbe
+parodie,2,parodie
+piece d'un acte.,2,Comédie
+huitieme proverbe.,2,proverbe
+pastorale en un acte,2,pastorale
+ou le triomphe d'amour,2,Tragi-Comédie
+vaudeville en un acte.,2,vaudeville
+a-propos en vers,2,monologue
+piece en un acte melee d'ariettes,1,Comédie
+quatorzieme proverbe.,1,proverbe
+piece historique,1,Comédie
+ou le combat ridicule.,1,Comédie
+pantomime en trois actes,1,pantomime
+"pochade en un acte, melee de couplets",1,autre
+trait historique,1,autre
+saynette a deux personnages,1,saynète
+monologue a trois personnages,1,monologue
+clermont ferrand,1,prologue
+ou l'adultere,1,Tragédie
+ou la comtesse faite a la hate.,1,Comédie
+revue et corrigee par son veritable auteur,1,Comédie
+seconde partie,1,Comédie
+monologues-express,1,monologue
+ou la veuve avare,1,Proverbe dramatique
+ou a l'impossible nul n'est tenu.,1,proverbe
+anniversaire de sa naissance.,1,monologue
+ou celui qui les sert tous et qui n'en contente aucun,1,Comédie
+ou la femme comme il y en a peu,1,Comédie
+ou le tribual de la chicane,1,autre
+ou la suite des deux billets,1,Comédie
+cinquante-neuvieme proverbe.,1,proverbe
+nouveaux dialogues des morts,1,dialogue
+"prophetie en un acte, en prose",1,Satire
+ou les amours de guillot et de ragotin.,1,Comédie
+nouvelle edition,1,burlesque
+vaudeville en un acte et en deux tableaux,1,vaudeville
+piece en trois actes.,1,féérie
+opera national.,1,autre
+"petite piece en un acte, et en vers.",1,autre
+pastorale dediee a ceux qui veulent rire.,1,pastorale
+petite piece en un acte,1,autre
+a son altesse serenissime mademoiselle de clermont,1,divertissement
+ou tancrede jugee par ses soeurs,1,Comédie
+preface monologue,1,monologue
+idylle militaire en un acte,1,Comédie
+sixieme proverbe.,1,proverbe
+ou la double infidelite.,1,opuscule dramatique
+septieme proverbe.,1,proverbe
+ou l'abus de l'esprit,1,Comédie
+ou trente lieues en poste.,1,proverbe
+contenant une description des moeurs et des coutumes de ces peuples sauvages.,1,dialogue
+ou le sultan poli par l'amour,1,parodie dramatique
+ou les genereux ennemis.,1,Tragi-Comédie
+cinquante huitieme proverbe.,1,proverbe
+divertissement qui a ete joue ensuite du pedant le samedi douze septembre 1711.,1,divertissement
+lettre a une dame de province,1,monologue
+poeme,1,monologue
+dialogue a la maniere de lucien,1,dialogue
+ou suite de mariane,1,Tragédie
+ou la dupe de soi-meme,1,Comédie
+monologue comique en vers,1,monologue
+l'on chasse l'on dechasse,1,autre
+ou la veille de la premiere representation du bourgeois gentilhomme,1,Comédie
+quinzieme proverbe.,1,proverbe
+episode,1,autre
+ou le mari confondu,1,Comédie
+ou le precheur converti,1,Comédie
+ou la veritable crtique de l'ecole des femmes ou la critique de la critique,1,Comédie
+piece en cinq actes,1,Comédie larmoyante
+quarante-sixieme proverbe.,1,proverbe
+ou les poetes reformes,1,autre
+ou suite de la scene lyrique de pigmalion,1,Comédie
+opera-comique,1,autre
+"fait historique en un acte, et en prose.",1,Drame bourgeois
+fils du roi de sicile,1,autre
+ou la veritable religion.,1,Tragédie
+ou les trois merlettes,1,autre
+nouvelle edition.,1,Comédie
+ou le combat de l'honneur et de l'amour,1,Tragédie
+ou un amour dedaigne,1,Comédie
+quarante-deuxieme proverbe.,1,proverbe
+ou la constance eprouvee,1,Tragi-Comédie
+ou les maccabees.,1,Tragédie
+ou mahomet le prophete.,1,Tragédie
+monologue en trois actes,1,monologue
+farce en trois actes.,1,farce
+"en un acte, et en vers libres.",1,Comédie
+"en trois actes, en prose.",1,Drame
+ou les menteurs qui ne mentent point,1,Comédie
+ou la vertu de la baguette,1,Comédie
+opera bouffe,1,autre
+opera-comique en un acte en un acte.,1,autre
+ou martyre sanglant de sainte cecile,1,Tragédie
+de la douairiere de billebahaut et de son fanfan de sotte-ville,1,autre
+quarante-quatrieme proverbe.,1,proverbe
+pochade grecque,1,Comédie
+saynete de salon,1,saynète
+ou les audiences de thalie.,1,Comédie
+apres une fete mondaine,1,dialogue
+ou le pour et le contre,1,dialogue
+dit par felix galipaux,1,monologue
+poeme tragi-comique,1,Tragi-Comédie
+pastorale heroique en musique,1,pastorale
+tome premier - 1 a 17,1,autre
+ou l'orpheline leguee,1,Comédie
+ou les fils ingrats,1,Comédie
+ou a quelque chose malheur est bon,1,Proverbe dramatique
+ou le prince jaloux,1,Comédie héroïque
+par toutes les nations du pays de canada a son entree au gouvernement de la nouvelle-france.,1,autre
+ballet pantomime en deux actes,1,autre
+parodie en un acte et en vaudevilles de medee,1,parodie
+tragi-parade,1,autre
+proverbe dramatique en un acte et en prose.,1,Proverbe dramatique
+ecrite le matin pour etre jouee le soir.,1,Comédie
+causerie a deux.,1,dialogue
+"ambigu-poissard, en un acte, en vers libres",1,autre
+saynette en un acte,1,saynète
+ou l'avaricieux de plaute,1,Tragi-Comédie
+"en trois actes, et en prose",1,Comédie
+chanson en deux actes,1,autre
+d'une autre facon.,1,autre
+divertissement represente par les sieurs dolet et la place.,1,divertissement
+quatrieme proverbe.,1,proverbe
+scene lyrique,1,autre
+dialogue en deux scenes,1,dialogue
+ou le mort suppose,1,Comédie
+fable,1,monologue
+ou tout de travers,1,Comédie
+ou la republicaine de malestroit,1,vaudeville
+ou le piano de berthe,1,Comédie
+ou l'aveugle amante,1,Tragi-Comédie
+peut etre joue a deux personnes.,1,farce
+ou il faut cultiver son jardin.,1,Comédie
+piece en un acte et en vaudevilles.,1,vaudeville
+ou la suite des bon menage,1,Comédie
+en cinq actes et en vers.,1,Comédie
+dedie au roi,1,Tragi-Comédie
+monologue provenco-comique,1,monologue
+ou daphnis et hortense,1,pastorale
+prologue pour la rentree de la troupe,1,prologue
+idylle moderne,1,Comédie
+joue sur la scene du theatre du gymnase le 1er janvier 1880,1,Comédie
+ou moise,1,Tragédie
+ou catilina,1,Tragédie
+"si ad naturam vixeris, numquam pauper eris",1,autre
+scene de la vie de bureau,1,Comédie
+"piece en trois actes, en vers",1,autre
+fantaisie,1,monologue
+operette,1,autre
+ou les malades qui se portent bien,1,Comédie
+fable en un acte,1,Comédie
+cinquante septieme proverbe.,1,proverbe
+pastorale heroique en cinq actes,1,pastorale
+ouvrage posthume,1,autre
+parodie de l'opera d'hypermnestre,1,autre
+onzieme proverbe.,1,proverbe
+ou l'homme du jour,1,Comédie de mœurs
+charade en trois parties,1,autre
+proverbe moral,1,proverbe
+reine de carie.,1,Tragi-Comédie
+prologue du tartuffe en vers,1,prologue
+(17 fevrier 1673),1,autre
+quarante-unieme proverbe.,1,proverbe
+ou le secret de rester en place.,1,Comédie
+a-propos en un acte,1,Comédie
+soliloque.,1,monologue
+troisieme proverbe.,1,proverbe
+ou les noces de laurette,1,Comédie
+ou valcour et zeila,1,Comédie
+ou la suite d'ibrahim bassa,1,Tragédie
+farce.,1,Farce
+pastorale heroique,1,pastorale
+scenario en 5 actes,1,Drame bourgeois
+piece dramatique,1,Drame
+avant une fete mondaine,1,dialogue
+ou l'illustre aventurier,1,Comédie
+ou la precaution inutile,1,Comédie
+parodie du quatrieme acte des elements,1,parodie
+guignol locataire,1,Comédie
+ou l'esclave genereuse.,1,vaudeville
+comtesse de barcelone,1,Tragi-Comédie
+ou la conclusion de cassandre,1,Tragi-Comédie
+poeme dramatique en cinq actes et en vers.,1,Drame
+en cinq actes.,1,Comédie
+"carillon, 2 decembre 1897.",1,saynète
+ou la defense de l'ecole des femmes,1,Comédie
+ecrite en collaboration avec maurice desvallieres,1,Comédie
+ou la manie de se plaindre,1,Comédie
+charade en trois actes,1,autre
+troisieme edition,1,autre
+"a quatre personnages, c'est a savoir",1,autre
+opera.,1,autre
+piece en une scene.,1,autre
+ou la mere coupable,1,Drame
+etude historique en vers,1,autre
+ou les medecins venges,1,Comédie
+ou la vengeance de la mort de cesar,1,Tragédie
+ou l'imposteur,1,Comédie
+tires de la diane de montemaior.,1,pastorale
+parodie de zaire,1,parodie
+pantomime en deux actes,1,autre
+"en deux actes, en prose, melee d'ariettes",1,Comédie
+"anecdote dramatigue, en vers patois et francais",1,autre
+ou les epreuves de la vertu,1,Drame bourgeois
+parade en vaudevilles melee de prose et de vers,1,vaudeville
+a monseigneur le prince de conde,1,Tragédie
+parodie en un acte et un vers des mousqueraires de mm. dumas et maquet.,1,parodie
+ou venus justifiee.,1,Comédie
+prix : 2 francs,1,autre
+opera en un acte,1,autre
+ou le siecle des grands hommes,1,autre
+ou l'empire des coutumes.,1,Tragédie
+dix-septieme proverbe.,1,proverbe
+"cree par delpierre, au grand concert parisien.",1,autre
+premier proverbe.,1,proverbe
+"petite piece en un acte et en prose, melee d'airs.",1,autre
+ou le tartuffe de moeurs.,1,Comédie
+piece en un acte et en vers,1,Comédie
+premier dialogue sur les affaires du temps,1,autre
+"dialogue, ou petite scene.",1,dialogue
+ou la petite maison,1,autre
+ou l'amour peintre,1,Comédie
+"opera-comique en un acte, mele d'ariettes sur des airs connus.",1,autre
+reine d'ecosse.,1,Tragédie
+parodie d'agis en un acte.,1,parodie
+ou le manteau,1,Comédie
+"representee pour la premiere fois, sur le theatre francais le 10 janvier 1738.",1,Satire
+ou la chute d'un ange,1,Drame
+pour servir de prologue du grondeur,1,prologue
+ou l'interessee,1,Comédie
+"ou le triomphe de la foi, et de la constance",1,Tragédie
+a propos en vers,1,monologue
+parodie du chinois de retour,1,parodie
+ou le sage gouverneur,1,Tragi-Comédie
+a propos en un acte et en vers.,1,monologue
+"piece en un acte, en prose",1,Comédie
+petite piece en un acte et en prose melee d'airs.,1,autre
+trente-quatrieme proverbe.,1,proverbe
+ou le jeu de l'oie,1,proverbe
+ou les faux enchantements,1,Comédie
+ou la sauvage,1,autre
+folie revue en un acte,1,autre
+tragi-ballet,1,autre
+"prologue ne un acte, en vers",1,prologue
+pour une distribution de diplomes,1,Théâtre d'éducation
+ou l'amie rivale,1,Comédie
+qui est nouvelle et n'a jamais ete representee.,1,Tragédie
+parodie nouvelle,1,parodie
+en un acte et en prose,1,Comédie
+opera-comique en un acte,1,autre
+pour la sainte-enfance,1,dialogue
+ou la lecture de phyche,1,Comédie
+scene proverbe en rimailles,1,proverbe
+proverbe en un acte et en prose,1,proverbe
+ou l'illustre desespere,1,Tragédie
+dediee a la reine,1,Tragi-Comédie
+ou le royaume mis en interdit.,1,Tragédie
+ou le fils criminel,1,Tragi-Comédie
+recueil de tirades et dialogues a l'usage des amusements du carnaval,1,dialogue
+ou le prejuge de la sympathie,1,Comédie
+(1642),1,monologue
+cinquieme empereur des turcs,1,Tragédie
+intermede,1,autre
+ou conversation comique sur les oeuvres de m. moliere.,1,conversation
+parodie des parodies de titon et l'aurore,1,parodie
+"nouvelle parodie d'armide en deux actes et en vers, meles de vaudevilles.",1,parodie
+traduit par eugene greslou.,1,autre
+"dediee a madame eleonor de roham, abbesse de l'abbaye royale de malnoue.",1,Tragédie
+quarante-septieme proverbe.,1,proverbe
+"a deux personnages, c'est a savoir",1,autre
+cinquieme proverbe.,1,proverbe
+"theatre italien, 17 mai 1877",1,Comédie
+ou un caprice imperial.,1,proverbe
+divertissement en musique,1,autre
+opera comique en un acte avec un prologue,1,autre
+traduit par cabaret-dupaty en 1863.,1,autre
+ou la vanite,1,Tragédie
+piece dramatique en deux actes.,1,Drame
+"representee pour le premiere fois, sur le theatre-francais de bordeaux, le 21 mai 1867, et sur la scene du grand theatre le 23 du meme mois.",1,monologue
+opera en cinq actes,1,autre
+ou la morte vive,1,Drame
+ou la satire du temps,1,Satire
+- guignol domestique -,1,Comédie
+prix : 10 centimes,1,autre
+parodie de la grande,1,parodie
+ou les esclaves,1,Comédie
+a-propos,1,monologue
+pour une reception de congreganistes,1,dialogue
+"esquisse, melee de complets",1,Comédie
+conference non politique,1,monologue
+pantomime a spectacle,1,autre
+ou les rois pasteurs,1,Tragédie
+en un acte,1,autre
+"concert d'instruments, recit grotesque.",1,autre
+"opera-comique en un acte en un acte et en canevas, avec un divertissement.",1,autre
+precedee de quelques reflexions sur le theatre allemand et suivie de notes historiques,1,Tragédie
+opera-comique en un acte.,1,autre
+parodie d'hypermnestre,1,parodie
+ou crispin l'heureux fourbe,1,Comédie
+piece comique,1,Comédie
+opera comique en un acte,1,autre
+piece nationale en 4 actes,1,autre
+proverbe a deux acteurs,1,proverbe
+de baro.,1,Tragi-Comédie
+par madame_la_comtesse de m***,1,proverbe
+trente-septieme proverbe.,1,proverbe
+medecins des moeurs.,1,Comédie
+dediee a son altesse de guise.,1,Tragi-Comédie
+deuxieme proverbe.,1,proverbe
+ou la mort de ciceron,1,Tragédie
+ou la suite du misanthrope,1,Comédie
+poesie,1,monologue
+ou le jugement de theodoric roi d'italie.,1,Tragi-Comédie
+"imite de milton, poete anglais.",1,autre
+ouvrage dramatique en trois actes,1,Drame
+ou la generosite chretienne,1,Tragédie
+apres leur passage du styx,1,autre
+ou la liberte,1,Tragédie
+avec un divertissement.,1,Comédie
+scene tiree du mercure galant,1,Comédie
+roi des lombards,1,Tragédie
+treizieme proverbe.,1,proverbe
+opera comique en trois actes,1,autre
+ou le triomphe et le sacrifice de la chastete,1,autre
+quarante-troiseme proverbe.,1,proverbe
+"proverbe archi-bete, en un acte.",1,proverbe
+trente-cinquieme proverbe.,1,proverbe
+"dialogue en vers, lu a l'academie de clermont, le 6 janvier 1876.",1,dialogue
+parodie d'alcibiade,1,parodie
+ou les contre-temps,1,Comédie
+- guignol locataire -,1,Comédie
+poeme de nouvelle invention.,1,Comédie
+dediee a madame la duchesse de roanez.,1,Tragédie
+ou le mort amoureux,1,Tragi-Comédie
+poeme dramatique en un acte,1,monologue
+ballet en musique,1,autre
+fragment d'un mystere inedit,1,mystère
+fantaisie en vers,1,autre
+piece en deux actes et en monologue.,1,monologue
+ou la generosite d'alexandre,1,Tragédie
+ou les americains,1,Tragédie
+ou la soiree d'auteuil,1,vaudeville
+scene pour deux jeunes filles,1,dialogue
+vaudeville,1,vaudeville
+ou la tolerance,1,Tragédie
+ou le moyen de parvenir.,1,proverbe
+divertissement comique en trois intermedes,1,divertissement
+ou l'intrigue des academies,1,Comédie
+255deg anniversaire de sa naissance.,1,dialogue
+parodie de l'acte des amazonnes,1,parodie
+le more de venise,1,monologue
+ou l'art d'aimer par arlequin,1,Comédie
+acte lyrique.,1,autre
+mascarade mise en musique par mr philidor l'aine,1,autre
+ou la vengeance des marquis,1,Comédie
+"paraphrase selon l'esprit des peres, du premier chapitre du cantique des cantiques.",1,Drame
+piece tragi-politi-comique,1,Tragi-Comédie
+ou le festin de pierre,1,Comédie
+ou le compliment improvise,1,dialogue
+roi des huns,1,Tragédie
+ou les dupes,1,Comédie
+ou le pedant amoureux,1,parodie
+vers qui devaient etre lus au theatre-francais pour l'anniversaire de sa naissance le 21 decembre 1855,1,monologue
+"representee pour la premiere fois au theatre antoine, le 26 novembre 1901.",1,Comédie
+parodie de philoctete en un acte en vers,1,parodie
+divertissement spirituel.,1,divertissement
+"dialogue, petits discours, recits facetieux pour la discrtibution des prix de 1858.",1,dialogue
+... nova epa. gregoire de tours.,1,autre
+ou l'accouchee,1,Comédie
+ou le reve suppose,1,proverbe
+parade,1,parade
+scene comique,1,Comédie
+et les vers de la henriade de voltaire,1,Tragédie
+ou momus corrige,1,Comédie
+monologue lyrique,1,monologue
+parodie de zoroastre,1,parodie
+ou l'amoureux extravagant,1,Comédie
+ou la constance,1,Tragédie
+general des parthes,1,Tragédie
+ou les battus paient l'amende,1,Comédie
+ou les malheurs domestiques du grand constantin,1,Tragédie
+ou la contre-critique de l'ecole des femmes,1,Comédie
+ou l'amant de lui-meme,1,Comédie
+"a quatre personnages,c'est a savoir",1,autre
+"en vers francais,",1,Tragédie
+seizieme proverbe.,1,proverbe
+chien de m. le marechal de vivonne,1,parodie
+feerie en un acte,1,féérie

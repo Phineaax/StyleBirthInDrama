@@ -1,0 +1,6 @@
+BEIGE = "#F2E8D2" # (fond)
+VERT  = "#223A27"   
+ROUGE = "#8B2D2D"   
+BLEU  = "#2F5170"  
+OCRE  = "#B8893A"
+BRUN = "#372911"
